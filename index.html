@@ -1,0 +1,1333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Middle Georgia Outdoor Tree Service LLC | Barnesville, GA &amp; Middle Georgia</title>
+  <meta name="description" content="Licensed & insured tree removal, pruning, stump grinding, and 24/7 emergency storm cleanup based in Barnesville, GA and serving Macon, Forsyth, Griffin, Warner Robins & Middle Georgia. Call Brian Wilson at (706) 741-9251." />
+
+  <!-- Google Fonts (100% Free) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --forest-dark: #142c1e;
+      --forest: #1f442f;
+      --forest-light: #2d5e41;
+      --amber: #d97706;
+      --amber-hover: #b45309;
+      --cream: #f8faf7;
+      --white: #ffffff;
+      --slate-900: #0f172a;
+      --slate-700: #334155;
+      --slate-500: #64748b;
+      --border: #e2e8f0;
+      --radius: 10px;
+      --shadow: 0 10px 25px -5px rgba(20, 44, 30, 0.08), 0 8px 10px -6px rgba(20, 44, 30, 0.04);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--slate-700);
+      background-color: var(--cream);
+      line-height: 1.6;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--slate-900);
+      line-height: 1.2;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Emergency Bar */
+    .top-bar {
+      background-color: var(--forest-dark);
+      color: var(--white);
+      font-size: 0.875rem;
+      padding: 8px 0;
+    }
+
+    .top-bar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .top-bar-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 500;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      background-color: #ef4444;
+      border-radius: 50%;
+      display: inline-block;
+      box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.3);
+    }
+
+    /* Header / Navbar */
+    header {
+      background-color: var(--white);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 80px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-weight: 800;
+      font-size: 1.08rem;
+      color: var(--forest-dark);
+      line-height: 1.15;
+    }
+
+    .logo-img-wrap {
+      width: 74px;
+      height: 62px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .logo-img-wrap img {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    .logo span {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--amber);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+    }
+
+    nav a {
+      font-weight: 500;
+      font-size: 0.95rem;
+      color: var(--slate-700);
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--forest);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      border: none;
+    }
+
+    .btn-primary {
+      background-color: var(--amber);
+      color: var(--white);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--amber-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-primary:disabled {
+      opacity: 0.7;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .btn-secondary {
+      background-color: var(--white);
+      color: var(--forest-dark);
+      border: 2px solid var(--white);
+    }
+
+    .btn-secondary:hover {
+      background-color: rgba(255, 255, 255, 0.9);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      color: var(--forest);
+      border: 1.5px solid var(--forest);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--forest);
+      color: var(--white);
+    }
+
+    .btn-sms {
+      background-color: #ecfdf5;
+      color: var(--forest-dark);
+      border: 1.5px solid var(--forest);
+    }
+
+    .btn-sms:hover {
+      background-color: var(--forest);
+      color: var(--white);
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+      color: var(--forest-dark);
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, rgba(20, 44, 30, 0.96) 0%, rgba(31, 68, 47, 0.92) 100%);
+      color: var(--white);
+      padding: 76px 0 88px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+      background-size: 24px 24px;
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-eyebrow {
+      display: inline-block;
+      background-color: rgba(217, 119, 6, 0.2);
+      color: #fbbf24;
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      color: var(--white);
+      font-size: clamp(2.1rem, 4vw, 3.25rem);
+      font-weight: 800;
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      font-size: 1.12rem;
+      color: #d1fae5;
+      margin-bottom: 28px;
+      max-width: 580px;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+
+    .trust-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 0.9rem;
+      color: #e2e8f0;
+    }
+
+    .trust-pill {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-weight: 500;
+    }
+
+    .hero-card {
+      background-color: var(--white);
+      color: var(--slate-900);
+      padding: 28px 30px 30px;
+      border-radius: 14px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+    }
+
+    .hero-logo-banner {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 12px;
+    }
+
+    .hero-logo-banner img {
+      max-width: 240px;
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: contain;
+    }
+
+    .hero-card h3 {
+      font-size: 1.32rem;
+      margin-bottom: 6px;
+      text-align: center;
+    }
+
+    .hero-card p {
+      color: var(--slate-500);
+      font-size: 0.92rem;
+      margin-bottom: 16px;
+      text-align: center;
+    }
+
+    .quick-list {
+      list-style: none;
+      margin-bottom: 20px;
+    }
+
+    .quick-list li {
+      padding: 9px 0;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+
+    .quick-list li:last-child {
+      border-bottom: none;
+    }
+
+    /* Section Defaults */
+    section {
+      padding: 80px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 52px;
+    }
+
+    .section-label {
+      color: var(--amber);
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.75rem, 3vw, 2.4rem);
+      margin-bottom: 14px;
+    }
+
+    .section-header p {
+      color: var(--slate-500);
+      font-size: 1.05rem;
+    }
+
+    /* Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+      border-color: #cbd5e1;
+    }
+
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      background-color: #ecfdf5;
+      color: var(--forest);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+
+    .service-card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      font-size: 0.95rem;
+      color: var(--slate-500);
+    }
+
+    /* Why Us / Local Expertise */
+    .why-us {
+      background-color: var(--white);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .split-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .feature-list {
+      display: grid;
+      gap: 20px;
+      margin-top: 24px;
+    }
+
+    .feature-item {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+
+    .feature-badge {
+      width: 34px;
+      height: 34px;
+      background-color: var(--forest);
+      color: var(--white);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .feature-item h4 {
+      font-size: 1.05rem;
+      margin-bottom: 4px;
+    }
+
+    .feature-item p {
+      font-size: 0.93rem;
+      color: var(--slate-500);
+    }
+
+    .service-area-box {
+      background-color: var(--forest-dark);
+      color: var(--white);
+      padding: 36px;
+      border-radius: 14px;
+    }
+
+    .service-area-box h3 {
+      color: var(--white);
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+    }
+
+    .service-area-box p {
+      color: #cbd5e1;
+      margin-bottom: 22px;
+      font-size: 0.95rem;
+    }
+
+    .town-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .town-tag {
+      background-color: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 500;
+    }
+
+    .town-tag.home-base {
+      background-color: rgba(217, 119, 6, 0.28);
+      border-color: #fbbf24;
+      color: #fef3c7;
+      font-weight: 600;
+    }
+
+    /* Reviews */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .review-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+    }
+
+    .stars {
+      color: var(--amber);
+      font-size: 1.1rem;
+      margin-bottom: 12px;
+      letter-spacing: 2px;
+    }
+
+    .review-text {
+      font-size: 0.95rem;
+      color: var(--slate-700);
+      margin-bottom: 18px;
+      font-style: italic;
+    }
+
+    .reviewer {
+      font-weight: 700;
+      color: var(--slate-900);
+      font-size: 0.92rem;
+    }
+
+    .reviewer span {
+      display: block;
+      font-weight: 400;
+      color: var(--slate-500);
+      font-size: 0.84rem;
+    }
+
+    /* Contact / Free Estimate */
+    .estimate-section {
+      background: linear-gradient(180deg, var(--cream) 0%, #eef2ec 100%);
+    }
+
+    .estimate-wrapper {
+      background: var(--white);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      overflow: hidden;
+    }
+
+    .estimate-info {
+      background-color: var(--forest);
+      color: var(--white);
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .estimate-info h3 {
+      color: var(--white);
+      font-size: 1.65rem;
+      margin-bottom: 12px;
+    }
+
+    .estimate-info p {
+      color: #d1fae5;
+      margin-bottom: 28px;
+    }
+
+    .contact-methods {
+      display: grid;
+      gap: 18px;
+    }
+
+    .contact-item strong {
+      display: block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #fbbf24;
+      margin-bottom: 3px;
+    }
+
+    .contact-item a, .contact-item span {
+      font-size: 1.05rem;
+      font-weight: 600;
+    }
+
+    .contact-links-inline {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .mini-chip {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 0.85rem !important;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+
+    .mini-chip:hover {
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    .estimate-form {
+      padding: 40px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--slate-900);
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--slate-900);
+      background-color: var(--white);
+      transition: border-color 0.2s;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--forest);
+      box-shadow: 0 0 0 3px rgba(31, 68, 47, 0.12);
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    .submit-actions {
+      display: grid;
+      gap: 10px;
+    }
+
+    .form-status {
+      display: none;
+      padding: 16px;
+      border-radius: 8px;
+      margin-top: 14px;
+      font-weight: 500;
+      font-size: 0.94rem;
+    }
+
+    .form-status.success {
+      background-color: #ecfdf5;
+      border: 1px solid #10b981;
+      color: #065f46;
+    }
+
+    .form-status.warning {
+      background-color: #fffbeb;
+      border: 1px solid #f59e0b;
+      color: #92400e;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--forest-dark);
+      color: #cbd5e1;
+      padding: 52px 0 28px;
+      font-size: 0.92rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 36px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .footer-brand-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+
+    .footer-logo-badge {
+      background: var(--white);
+      border-radius: 10px;
+      padding: 4px 8px;
+      width: 96px;
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .footer-logo-badge img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    footer h4 {
+      color: var(--white);
+      font-size: 1.05rem;
+      margin-bottom: 14px;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+    }
+
+    .footer-links a:hover {
+      color: var(--white);
+    }
+
+    .footer-bottom {
+      padding-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.85rem;
+      color: #94a3b8;
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-grid,
+      .split-grid,
+      .estimate-wrapper {
+        grid-template-columns: 1fr;
+      }
+
+      .services-grid,
+      .reviews-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 720px) {
+      nav, .nav-actions .btn-outline {
+        display: none;
+      }
+
+      .mobile-menu-btn {
+        display: block;
+      }
+
+      nav.open {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        right: 0;
+        background: var(--white);
+        padding: 20px;
+        border-bottom: 1px solid var(--border);
+        gap: 16px;
+        box-shadow: var(--shadow);
+      }
+
+      .services-grid,
+      .reviews-grid,
+      .form-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 56px 0 64px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Emergency Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-badge">
+        <span class="pulse-dot"></span>
+        <span>24/7 Emergency Storm &amp; Fallen Tree Response • Barnesville &amp; Middle Georgia</span>
+      </div>
+      <div>
+        Call or Text Brian Wilson: <a href="tel:+17067419251" style="font-weight:700; text-decoration:underline;">(706) 741-9251</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <div class="logo-img-wrap">
+          <img src="logo.jpg" alt="Middle Georgia Outdoor Tree Service LLC Logo" onerror="this.style.display='none';" />
+        </div>
+        <div>
+          Middle Georgia Outdoor
+          <span>Tree Service LLC • Barnesville, GA</span>
+        </div>
+      </a>
+
+      <nav id="mainNav">
+        <a href="#services">Services</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#areas">Service Area</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#estimate">Free Estimate</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tel:+17067419251" class="btn btn-outline">(706) 741-9251</a>
+        <a href="#estimate" class="btn btn-primary">Free Quote</a>
+        <button class="mobile-menu-btn" id="menuToggle" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-eyebrow">Based in Barnesville, GA • Serving All of Middle Georgia</span>
+        <h1>Safe, Reliable Tree Care for Middle Georgia Homes &amp; Land</h1>
+        <p>From towering Georgia pines and storm-damaged oaks to precision pruning and stump grinding, Middle Georgia Outdoor Tree Service LLC gets the job done safely, cleanly, and on budget.</p>
+        
+        <div class="hero-cta-group">
+          <a href="#estimate" class="btn btn-primary">Request a Free Estimate</a>
+          <a href="tel:+17067419251" class="btn btn-secondary">Call (706) 741-9251</a>
+        </div>
+
+        <div class="trust-pills">
+          <div class="trust-pill">✓ Licensed &amp; Insured LLC</div>
+          <div class="trust-pill">✓ Free On-Site Estimates</div>
+          <div class="trust-pill">✓ Complete Yard Cleanup</div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-logo-banner">
+          <img src="logo.jpg" alt="Middle Georgia Outdoor Tree Service LLC - Barnesville, GA" onerror="this.parentElement.style.display='none';" />
+        </div>
+        <h3>Need a Tree Taken Down Fast?</h3>
+        <p>Speak directly with Brian Wilson about tight residential spaces, storm damage, or lot clearing.</p>
+        <ul class="quick-list">
+          <li>🌲 Hazardous &amp; Large Tree Removal</li>
+          <li>✂️ Canopy Trimming &amp; Deadwooding</li>
+          <li>🪵 Deep Stump Grinding &amp; Root Removal</li>
+          <li>⚡ 24/7 Emergency Storm Cleanup</li>
+          <li>🚜 Brush Clearing &amp; Lot Prep</li>
+        </ul>
+        <a href="#estimate" class="btn btn-primary" style="width:100%;">Message Brian for a Free Quote →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Our Core Services</span>
+        <h2>Complete Outdoor Tree &amp; Brush Solutions</h2>
+        <p>Whether you have a leaning loblolly pine threatening your roof or need a backyard cleared out, our crew has the rigging and equipment to handle it safely.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22v-8M8 14l4-5 4 5H8zM9 9l3-5 3 5H9z"/></svg>
+          </div>
+          <h3>Safe Tree Removal</h3>
+          <p>Technical, sectional takedowns for dead, dying, or storm-compromised trees—even in tight Middle Georgia neighborhoods close to homes, fences, and pools.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+          </div>
+          <h3>Tree Trimming &amp; Pruning</h3>
+          <p>Improve tree health, boost curb appeal, and keep heavy limbs off your roof and driveway with proper crown thinning and weight reduction.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 3"/></svg>
+          </div>
+          <h3>Stump Grinding</h3>
+          <p>Reclaim your lawn and stop tripping hazards. We grind stumps well below grade so you can sod, seed, or landscape right over the spot.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
+          <h3>Emergency Storm Cleanup</h3>
+          <p>Georgia storms hit hard. We offer rapid response to safely remove trees from roofs, driveways, and structures and help document damage for insurance.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 15h18M9 3v18"/></svg>
+          </div>
+          <h3>Lot &amp; Land Clearing</h3>
+          <p>Prepping land for a new build, workshop, or pasture? We clear overgrown brush, saplings, sweetgums, and unwanted timber efficiently.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Hazard Tree Assessments</h3>
+          <p>Not sure if that leaning oak or hollow pecan tree is safe? We inspect root stability, trunk decay, and limb load to give you honest guidance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us & Service Areas -->
+  <section class="why-us" id="why-us">
+    <div class="container split-grid">
+      <div>
+        <span class="section-label">Why Middle Georgia Homeowners Trust Us</span>
+        <h2>Honest Pricing, Zero Mess Left Behind</h2>
+        <p style="color: var(--slate-500); margin-top: 10px;">Inviting heavy equipment onto your property requires trust. We treat your yard like our own from the first walk-through to the final leaf blow.</p>
+
+        <div class="feature-list">
+          <div class="feature-item">
+            <div class="feature-badge">1</div>
+            <div>
+              <h4>Licensed &amp; Insured LLC</h4>
+              <p>Comprehensive liability coverage protects your home, vehicles, and neighboring properties on every single job.</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-badge">2</div>
+            <div>
+              <h4>Transparent, Upfront Written Quotes</h4>
+              <p>No surprise add-ons. Brian Wilson walks your property, explains the plan, and gives you a clear price before any saw starts.</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-badge">3</div>
+            <div>
+              <h4>Spotless Yard Cleanup</h4>
+              <p>We haul away logs, chip brush, rake debris, and blow off driveways so your yard looks cleaner than when we arrived.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-area-box" id="areas">
+        <h3>Rooted in Barnesville, Serving Middle Georgia</h3>
+        <p>Based right in Barnesville, GA, our crews are on the road daily across Lamar, Monroe, Spalding, Pike, Upson, Butts, Bibb, and Houston counties.</p>
+        
+        <div class="town-tags">
+          <span class="town-tag home-base">★ Barnesville (Home Base)</span>
+          <span class="town-tag">Milner</span>
+          <span class="town-tag">Forsyth</span>
+          <span class="town-tag">Griffin</span>
+          <span class="town-tag">Thomaston</span>
+          <span class="town-tag">Zebulon</span>
+          <span class="town-tag">Jackson</span>
+          <span class="town-tag">Macon</span>
+          <span class="town-tag">Warner Robins</span>
+          <span class="town-tag">Perry</span>
+          <span class="town-tag">Byron</span>
+          <span class="town-tag">Fort Valley</span>
+        </div>
+
+        <p style="font-size: 0.88rem; margin-bottom: 18px;">Outside these towns? Call or text Brian at <a href="tel:+17067419251" style="text-decoration:underline; font-weight:600;">(706) 741-9251</a>—we frequently travel across surrounding rural properties and acreage.</p>
+        <a href="#estimate" class="btn btn-primary">Check Availability in Your Area</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Local Reputation</span>
+        <h2>What Your Middle Georgia Neighbors Say</h2>
+        <p>Our business grows by word-of-mouth from satisfied homeowners and property managers.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Had two massive pine trees leaning right toward our roof near Barnesville. Their crew dropped them piece by piece without touching a single shrub or fence panel. Cleanup was spotless."</p>
+          <div class="reviewer">
+            Marcus T.
+            <span>Barnesville, GA</span>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"After a summer thunderstorm split a large oak over our driveway, Middle Georgia Outdoor Tree Service came out the same morning, cleared it fast, and charged a very fair price."</p>
+          <div class="reviewer">
+            Sarah &amp; David K.
+            <span>Forsyth, GA</span>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Used Brian and his crew for trimming four pecan trees and grinding three old stumps. Prompt, polite, and easy to communicate with from the estimate to final walkthrough."</p>
+          <div class="reviewer">
+            Greg H.
+            <span>Macon, GA</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Free Estimate / Contact Section -->
+  <section class="estimate-section" id="estimate">
+    <div class="container">
+      <div class="estimate-wrapper">
+        <div class="estimate-info">
+          <div>
+            <h3>Get Your Free, No-Obligation Estimate</h3>
+            <p>Fill out the form to send your details to Brian Wilson, or tap below to call or send a text message directly to his phone.</p>
+          </div>
+
+          <div class="contact-methods">
+            <div class="contact-item">
+              <strong>Contact Name</strong>
+              <span>Brian Wilson</span>
+            </div>
+            <div class="contact-item">
+              <strong>Call or Text Directly</strong>
+              <a href="tel:+17067419251">(706) 741-9251</a>
+              <div class="contact-links-inline">
+                <a href="tel:+17067419251" class="mini-chip">📞 Call Brian</a>
+                <a href="sms:+17067419251" class="mini-chip">💬 Text Brian</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <strong>Location &amp; Hours</strong>
+              <span>Barnesville, GA • Serving Middle Georgia<br>Mon–Sat: 7:00 AM – 7:00 PM<br>24/7 Emergency Storm Line</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="estimate-form">
+          <!-- Built-in Free Netlify Form (Zero API keys required) -->
+          <form id="quoteForm" name="estimate" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="estimate" />
+            <p style="display: none;">
+              <label>Leave this field blank: <input name="bot-field" /></label>
+            </p>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" placeholder="John Smith" required />
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" placeholder="(706) 555-1234" required />
+              </div>
+
+              <div class="form-group">
+                <label for="city">City / Town *</label>
+                <input type="text" id="city" name="city" placeholder="e.g., Barnesville, Forsyth, Macon" required />
+              </div>
+
+              <div class="form-group">
+                <label for="service">Service Needed</label>
+                <select id="service" name="service">
+                  <option value="Tree Removal">Tree Removal</option>
+                  <option value="Tree Trimming / Pruning">Tree Trimming / Pruning</option>
+                  <option value="Stump Grinding">Stump Grinding</option>
+                  <option value="Emergency Storm Damage">Emergency Storm Damage</option>
+                  <option value="Lot / Brush Clearing">Lot / Brush Clearing</option>
+                  <option value="Not Sure / Need Assessment">Not Sure / Need Assessment</option>
+                </select>
+              </div>
+
+              <div class="form-group full">
+                <label for="details">Project Details</label>
+                <textarea id="details" name="details" placeholder="How many trees? Near any structures or power lines? Any urgency?"></textarea>
+              </div>
+            </div>
+
+            <div class="submit-actions">
+              <button type="submit" id="submitBtn" class="btn btn-primary" style="width: 100%; padding: 14px;">
+                Send Estimate Request Online
+              </button>
+              <button type="button" id="smsSendBtn" class="btn btn-sms" style="width: 100%; padding: 12px;">
+                💬 Or Send These Details as a Text to (706) 741-9251
+              </button>
+            </div>
+
+            <div class="form-status" id="formStatus"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-row">
+            <div class="footer-logo-badge">
+              <img src="logo.jpg" alt="Middle Georgia Outdoor Tree Service LLC Logo" onerror="this.parentElement.style.display='none';" />
+            </div>
+            <div>
+              <h4 style="margin-bottom: 4px;">Middle Georgia Outdoor Tree Service LLC</h4>
+              <span style="color: #fbbf24; font-size: 0.85rem; font-weight: 600;">Barnesville, GA</span>
+            </div>
+          </div>
+          <p style="max-width: 360px; line-height: 1.65; margin-bottom: 12px;">
+            Locally owned and operated tree care specialists committed to safety, honest estimates, and keeping Middle Georgia properties safe and clean.
+          </p>
+          <p style="color: #ffffff; font-weight: 600;">
+            Contact: Brian Wilson • <a href="tel:+17067419251" style="color: #fbbf24;">(706) 741-9251</a>
+          </p>
+        </div>
+
+        <div>
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="#services">Tree Removal</a></li>
+            <li><a href="#services">Tree Trimming &amp; Pruning</a></li>
+            <li><a href="#services">Stump Grinding</a></li>
+            <li><a href="#services">24/7 Storm Cleanup</a></li>
+            <li><a href="#services">Land &amp; Lot Clearing</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Service Area</h4>
+          <ul class="footer-links">
+            <li>Barnesville &amp; Lamar County</li>
+            <li>Forsyth &amp; Monroe County</li>
+            <li>Griffin &amp; Thomaston</li>
+            <li>Macon &amp; Bibb County</li>
+            <li>Warner Robins &amp; Perry</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; <span id="year"></span> Middle Georgia Outdoor Tree Service LLC. All rights reserved.</div>
+        <div>Licensed &amp; Insured • Barnesville, GA</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const mainNav = document.getElementById('mainNav');
+
+    menuToggle.addEventListener('click', () => {
+      mainNav.classList.toggle('open');
+    });
+
+    mainNav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mainNav.classList.remove('open');
+      });
+    });
+
+    // Helper: Build pre-filled SMS URL for iOS and Android
+    function buildSmsHref() {
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const city = document.getElementById('city').value.trim();
+      const service = document.getElementById('service').value;
+      const details = document.getElementById('details').value.trim();
+
+      const lines = [
+        "Hi Brian, I'd like a tree service estimate:",
+        name ? `Name: ${name}` : null,
+        phone ? `Callback #: ${phone}` : null,
+        city ? `City: ${city}` : null,
+        `Service: ${service}`,
+        details ? `Details: ${details}` : null
+      ].filter(Boolean);
+
+      const body = encodeURIComponent(lines.join('\n'));
+      const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent);
+      const separator = isIOS ? '&' : '?';
+      return `sms:+17067419251${separator}body=${body}`;
+    }
+
+    const smsSendBtn = document.getElementById('smsSendBtn');
+    const formStatus = document.getElementById('formStatus');
+
+    smsSendBtn.addEventListener('click', () => {
+      window.location.href = buildSmsHref();
+    });
+
+    // Submit form to Netlify Forms (100% Free, Unlimited Submissions)
+    const quoteForm = document.getElementById('quoteForm');
+    const submitBtn = document.getElementById('submitBtn');
+
+    quoteForm.addEventListener('submit', async function(e) {
+      e.preventDefault();
+      formStatus.style.display = 'none';
+      formStatus.className = 'form-status';
+
+      // Friendly notice when opening index.html directly from computer before hosting
+      if (window.location.protocol === 'file:') {
+        formStatus.classList.add('warning');
+        formStatus.innerHTML =
+          'Local preview mode: Upload this folder to <strong>Netlify (Free)</strong> so online form submissions go to your inbox. You can test the green <strong>Text to (706) 741-9251</strong> button right now!';
+        formStatus.style.display = 'block';
+        return;
+      }
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending...';
+
+      try {
+        const formData = new FormData(quoteForm);
+        const response = await fetch('/', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+          body: new URLSearchParams(formData).toString()
+        });
+
+        if (response.ok) {
+          formStatus.classList.add('success');
+          formStatus.textContent =
+            'Thank you! Your estimate request has been sent to Brian Wilson. We will call or text you shortly!';
+          formStatus.style.display = 'block';
+          quoteForm.reset();
+        } else {
+          throw new Error('Form submission failed');
+        }
+      } catch (err) {
+        formStatus.classList.add('warning');
+        formStatus.innerHTML =
+          'Could not send online right now. Please tap the text button above or call/text Brian directly at <a href="tel:+17067419251" style="text-decoration:underline; font-weight:700;">(706) 741-9251</a>.';
+        formStatus.style.display = 'block';
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Send Estimate Request Online';
+      }
+    });
+  </script>
+</body>
+</html>
